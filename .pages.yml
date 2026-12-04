@@ -11,8 +11,10 @@ content:
     view:
       primary: title
       fields: [title, status, price]
-      sort: order
-      order: asc
+      sort: [order]
+      default:
+        sort: order
+        order: asc
     fields:
       - name: title
         label: Название
