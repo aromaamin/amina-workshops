@@ -36,14 +36,12 @@ layout: base.njk
         <span class="workshop-summary-mobile">{{ summary | safe }}</span>
         {% endif %}
       </p>
-      <div class="facts workshop-hero-reveal workshop-hero-reveal-4">
+            <div class="facts workshop-hero-reveal workshop-hero-reveal-4">
         {% if duration %}<span>{{ duration }}</span>{% endif %}
         {% if price %}<span>{{ price }}</span>{% endif %}
         {% if status %}<span>{{ status }}</span>{% endif %}
+        {% if location %}<span>{{ location | escape }}</span>{% endif %}
       </div>
-      {% if location %}
-      <p class="workshop-hero-reveal workshop-hero-reveal-4" style="font-size: 0.875rem; margin: 0 0 1rem;">{{ location | escape }}</p>
-      {% endif %}
       {% if whatsapp %}
       <a class="button workshop-hero-reveal workshop-hero-reveal-5" href="{{ whatsapp }}" target="_blank" rel="noopener">Записаться в WhatsApp</a>
       {% endif %}
