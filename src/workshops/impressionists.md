@@ -7,7 +7,7 @@ summary: >-
   собственной живописной работы на холсте.
 duration: 3 часа
 price: 50 eur
-status: 22 ноября | 16:00
+status: Ближайшая дата уточняется
 location: Riga, Dzirnavu iela 53
 cover: /assets/impressionist-painting-in-a-cozy-studio.jpg
 program: >-
